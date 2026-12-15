@@ -1,0 +1,12 @@
+# Kafka, PostgreSQL, mot de passe et données locales
+.runtime/
+
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+*.log
