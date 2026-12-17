@@ -21,6 +21,7 @@ Les livrets sont écrits pour **Ubuntu / WSL2**, mais j'ai tout fait sur un **Ma
 | vérification / choix du JDK | `/usr/libexec/java_home -V` | les JDK sont gérés différemment sur Mac |
 | `apt install` (PostgreSQL) | Postgres.app | pas d'`apt`, et Homebrew voulait tout compiler sur Mac Intel |
 | `PG_BIN` de l'installation Linux | `PG_BIN=/Applications/Postgres.app/Contents/Versions/18/bin` | réglé dans `infra/env.sh` |
+| `uv pip install --python "$PY" ...` | `"$PY" -m pip install ...` | `uv` pas installé sur mon Mac, pip fait pareil dans le `.venv` (S7) |
 
 À savoir aussi :
 - J'ai ajouté `export PATH="$PG_BIN:$PATH"` dans `infra/env.sh`, sinon `psql` n'est pas trouvé.
